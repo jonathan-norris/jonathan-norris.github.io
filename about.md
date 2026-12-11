@@ -10,11 +10,7 @@ permalink: /
 <div>
 <img src="{{site.baseurl}}/images/cycling1.MP.jpg"
      alt="Picture"
-     width="70%"
-     height="auto"
-     max-width="330px"
-     min-width="10em"
-     style="display: block; margin: 0 auto" /></div>
+     style="display: block; margin: 0 auto; width: 70%; height: auto; max-width: 330px; min-width: 10em;" /></div>
 
 &nbsp;
 
@@ -48,7 +44,7 @@ Landmine clearance restores the productive value of contaminated land, promising
 <small>[ <a href="#/" onclick="visib('cambodiabomb')">Abstract</a> | [Latest Draft][cambodiabomb-draft] ] </small> 
 
 <div id="cambodiabomb" style="display: none; text-align: justify; line-height: 1.2" ><small>
-Communities exposed to the same conflict often follow different recovery paths. One reason may be that conflict leaves two distinct legacies. Unexploded ordnance (UXO) creates a lasting hazard, while ordnance that detonates causes destruction but leaves room to rebuild. We study the US bombing of Cambodia (1965--1973), using soil type to predict the likelihood of detonation. With geo-coded data on every recorded strike and a spatial matching approach, we test whether bombed communities still lag behind similar unbombed neighbors on the same soil decades later. On soft soil, where bombs were less likely to detonate, bombed communities face more UXO incidents, worse health, lower development, reduced income, smaller cultivated fields and lower crop revenues, consistent with a \emph{risk} channel. On hard soil, where ordnance was more likely to detonate, bombed communities instead show stronger health, development and household income. We consider the replacement of older capital, resettlement and public investment as explanations for these gains. Our evidence shows that absent persistent hazard, destruction need not prevent long-run recovery.
+Communities exposed to the same conflict often follow different recovery paths. One reason may be that conflict leaves two distinct legacies. Unexploded ordnance (UXO) creates a lasting hazard, while ordnance that detonates causes destruction but leaves room to rebuild. We study the US bombing of Cambodia (1965--1973), using soil type to predict the likelihood of detonation. With geo-coded data on every recorded strike and a spatial matching approach, we test whether bombed communities still lag behind similar unbombed neighbors on the same soil decades later. On soft soil, where bombs were less likely to detonate, bombed communities face more UXO incidents, worse health, lower development, reduced income, smaller cultivated fields and lower crop revenues, consistent with a <em>risk</em> channel. On hard soil, where ordnance was more likely to detonate, bombed communities instead show stronger health, development and household income. We consider the replacement of older capital, resettlement and public investment as explanations for these gains. Our evidence shows that absent persistent hazard, destruction need not prevent long-run recovery.
 </small><br><br/></div>
 
 [cambodiabomb-draft]: {{site.baseurl}}/files/cambodia_lrbombing_JOEGrevise.pdf
@@ -109,7 +105,7 @@ We study the long-run effects of income differences within peer compositions. An
 <small>[ <a href="#/" onclick="visib('lrpeermh')">Abstract</a> | [Draft][lrpeermh-draft] | [Published Link][lrpeermh-pub] | [Replication Package][lrpeermh-repo] | [Media][lrpeermh-media] ] </small>
 
 <div id="lrpeermh" style="display: none; text-align: justify; line-height: 1.2" ><small>
-This paper studies how peers in school affect students' mental health. Guided by a theoretical framework, we find that increasing students’ relative ranks in their cohorts by one standard deviation improves their mental health by 6\% of a standard deviation conditional on own ability. These effects are more pronounced for low-ability students, persistent for at least 14 years, and carry over to economic long-run outcomes. Moreover, we document a strong asymmetry: Students who receive negative rather than positive shocks react more strongly. Our findings therefore provide evidence on how the school environment can have long-lasting consequences for the well-being of individuals.
+This paper studies how peers in school affect students' mental health. Guided by a theoretical framework, we find that increasing students’ relative ranks in their cohorts by one standard deviation improves their mental health by 6% of a standard deviation conditional on own ability. These effects are more pronounced for low-ability students, persistent for at least 14 years, and carry over to economic long-run outcomes. Moreover, we document a strong asymmetry: Students who receive negative rather than positive shocks react more strongly. Our findings therefore provide evidence on how the school environment can have long-lasting consequences for the well-being of individuals.
 </small><br><br/></div>
 
 [lrpeermh-draft]: {{site.baseurl}}/files/kiessling_norris122021.pdf
@@ -118,7 +114,7 @@ This paper studies how peers in school affect students' mental health. Guided by
 [lrpeermh-media]: https://www.faz.net/aktuell/wirtschaft/wie-leistungsvergleiche-zwischen-schuelern-krank-machen-17019068.html 
 
 
-**Troubled in School: Does Maternal Involvement Matter for Adolescents** (with <a href="https://bryan.uncg.edu/faculty-and-staff/van-hasselt-martijn-nicolaas-pieter-n/" style="color: black;">Martijn van Hasselt</a>), Accepted (2023), *Journal of Population Economics*. <br/>
+**Troubled in School: Does Maternal Involvement Matter for Adolescents?** (with <a href="https://bryan.uncg.edu/faculty-and-staff/van-hasselt-martijn-nicolaas-pieter-n/" style="color: black;">Martijn van Hasselt</a>), *Journal of Population Economics* 36, no. 4 (2023): 2655-2689. <br/>
 <small>[ <a href="#/" onclick="visib('schtr')">Abstract</a> | [Draft][schtr-draft] | [Published Link][schtr-pub] ] </small>
 
 <div id="schtr" style="display: none; text-align: justify; line-height: 1.2" ><small>
@@ -129,7 +125,7 @@ We estimate the causal effect of mother's involvement on the amount of trouble a
 [schtr-pub]: https://doi.org/10.1007/s00148-023-00950-4
 
 
-**Peer Gender and Schooling: Evidence from Ethiopia** (with <a href="https://sites.google.com/view/danielborbely/home" style="color: black;">Daniel Borbely</a>) and <a href="https://sites.google.com/view/agneseromiti/home" style="color: black;">Agnese Romiti</a>), Accepted (2022), *Journal of Human Capital*. <br/>
+**Peer Gender and Schooling: Evidence from Ethiopia** (with <a href="https://sites.google.com/view/danielborbely/home" style="color: black;">Daniel Borbely</a> and <a href="https://sites.google.com/view/agneseromiti/home" style="color: black;">Agnese Romiti</a>), *Journal of Human Capital* 17, no. 2 (2023): 207-249. <br/>
 <small>[ <a href="#/" onclick="visib('peergender')">Abstract</a> | [Draft][peergender-draft] | [Published Link][peergender-pub] ] </small>
 
 <div id="peergender" style="display: none; text-align: justify; line-height: 1.2" ><small>
@@ -175,7 +171,7 @@ Within the economic literature, studies in identity economics, peer effects, and
 ### Work in Progress
 <hr>
 
-Handcuffing the Grabbing Hand: Evidence from China's Anticorruption Campaign (with <a href="https://sites.google.com/site/qaquocanhdo/" style="color: black;">Guo Jingyuan</a>, <a href="https://sites.google.com/view/jingyuanguo/home" style="color: black;">Quoc-Anh Do</a>, and <a href="https://sites.google.com/site/feixugracesunshine59/fei-xu" style="color: black;">Fei Xu</a>)
+Handcuffing the Grabbing Hand: Evidence from China's Anticorruption Campaign (with <a href="https://sites.google.com/view/jingyuanguo/home" style="color: black;">Jingyuan Guo</a>, <a href="https://sites.google.com/site/qaquocanhdo/" style="color: black;">Quoc-Anh Do</a>, and <a href="https://sites.google.com/site/feixugracesunshine59/fei-xu" style="color: black;">Fei Xu</a>)
 
 
 
